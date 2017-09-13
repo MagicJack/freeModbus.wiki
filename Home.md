@@ -11,6 +11,7 @@ I'm trying to rewrite a new version base on it.
     * support multiple connection of TCP
     * gateway features
 * easier to read and understanding the codes.
+
 I'll fix all bugs that I've found while rewiting v2.0.<br />
 But not on the demo codes yet.
 
