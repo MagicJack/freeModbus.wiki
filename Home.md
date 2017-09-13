@@ -10,7 +10,7 @@ I'm trying to rewrite a new version base on it.
     * support hardware FIFOs of UART
     * support multiple serial ports for RTU/ASCII
     * support multiple connection of TCP
-    * gateway features
+    * Modbus protocol gateway
 * easier to read and understanding the codes.
 
 I've fix all bugs that I've found while rewiting v2.0.<br />
