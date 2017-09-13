@@ -7,6 +7,7 @@ It's a freemodbus library for embedded systems (http://freemodbus.org/), that wa
 I'm trying to rewrite a new version base on it.
 * Moke the codes more solid
 * add new features such as
+    * support hardware FIFOs of UART
     * support multiple serial ports for RTU/ASCII
     * support multiple connection of TCP
     * gateway features
