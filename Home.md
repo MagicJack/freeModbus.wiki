@@ -13,9 +13,9 @@ I'm trying to rewrite a new version base on it.
     * Modbus protocol gateway
 * easier to read and understanding the codes.
 
-I've fix all bugs that I've found while rewiting v2.0.<br />
+I've fix all bugs that I've found while rewriting v2.0.<br />
 But not on the demo codes yet.
 
-Later it will be released as ver. 1.6.0
+Later it will be released as ver. 1.6.0 after testing.
 
 
