@@ -12,7 +12,7 @@ I'm trying to rewrite a new version base on it.
     * support multiple connection of TCP
     * Modbus protocol gateway
 * Easier to read and understanding the codes.
-    * Rename internal variable, functions
+    * Rename internal variable, functions (Sorry, I really really don't like the Hungarian notation. Cause, it makes my brain obstructed.)
     * Make some mechanism to keep the old porting works without modify the origin port, if the API is changed for some reason.
 
 I've patch all bugs that I've found while rewriting v2.0.<br />
